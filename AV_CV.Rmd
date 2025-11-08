@@ -1,0 +1,118 @@
+---
+name: Luca 
+surname: Hechenblaikner
+address: "Vinaders 340, 6156 Gries am Brenner, Tirol, Österreich"
+phone: +43 660 430 8922
+email: "luca.hechenblaikner@gmail.com"
+headcolor: "414141"
+output:
+  vitae::awesomecv:
+    keep_tex: true
+---
+
+\begin{picture}(0,0)
+  \put(-10,-10){
+    \begin{tikzpicture}
+      \clip (1.5,1.5) circle (1.5cm);
+      \node at (1.5,1.5) {\includegraphics[width=3cm]{Foto.jpg}};
+    \end{tikzpicture}
+  }
+\end{picture}
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(vitae)
+```
+
+# Ausbildung
+
+```{r}
+library(tibble)
+tribble(
+  ~ Degree, ~ Year, ~ Institution, ~ Where, ~ Descritption,
+  
+  "Bachelorstudium der Wirtschaftswissenschaften (5. Semester)", "10/2023 - heute", "Leopold-Franzens-Universität Innsbruck", "Innsbruck, Österreich",
+ list("Vertiefungsrichtung: Volkswirtschaftslehre (1,3 Notendurchschnitt)",
+         "Schwerpunkte: Ökonometrie, Data Science, Controlling, Machine Learning, International Economics"),
+  
+ 
+ "Matura | Zweig: Human", "09/2018 - 07/2023", "Ferrarischule Innsbruck (HLW)", "Innsbruck, Österreich", 
+  list("Höhere Lehranstalt für wirtschaftliche Berufe",
+       "Grundausbildung in Rechnungswesen und Betriebswirtschaftslehre",
+       "Maturaschnitt: 1,0")
+  
+) %>%
+  detailed_entries(Degree, Year, Institution, Where, Descritption)
+```
+
+# Arbeitserfahrung
+
+```{r}
+library(tibble)
+
+tribble(
+  ~ Job_description, ~ Year, ~ employer, ~ Where, ~ Details,
+  
+  "IQS Testleiter - PISA 2025", "04/2025", " Institut des Bundes für Qualitätssicherung im österreichischen Schulwesen", "Tirol, Österreich",
+  list("Durchführung von PISA Testsitzungen unter standardisiertem Protokoll",
+       "Koordinierung der Testsitzungen gemeinsam mit den Schulen und dem IQS"
+       ),
+  
+  "Allrounder (10-15 Stunden)", "2019 - heute", "Gasthaus Vinaders - Mitarbeit im Elternbetrieb", "Gries am Brenner, Österreich",
+  list("Erstellung eines standardisiertes Buchungsbestätigungsformular mit R Markdown",
+       "Durchführung von verschiedenen Kalkulationen für Investitionsentscheidungen und Produktbepreisungen",
+    "Durchführung von Getränke- und Essenservice",
+       "Erledigung von verschiedenen Vor- und Nachbereitungsaufgaben"),
+  
+  "Buchhaltungs-Praktikant", "08/2022-09/2022", "Rauch Steuerberatungs GmbH", "Steinach am Brenner, Österreich", 
+  list("Verbuchung laufender Geschäftsfälle in der 
+       Einnahmen- Ausgabenrechnung sowie doppelter Buchführung",
+       "Durchführung von unterstützenden Tätigkeiten in der Lohnverrechnung")
+) %>%
+  detailed_entries(Job_description, Year, employer, Where, Details)
+```
+
+# Kenntnisse und Interessen
+
+\begin{cvskills}
+
+\cvskill
+  {Programmiersprachen}
+  { \begin{itemize}
+      \item R / R Markdown / Latex (Fortgeschritten) 
+      \item SQL (Grundkenntnisse) 
+    \end{itemize}
+    } 
+
+\cvskill
+  {Programmkenntnisse}
+  { \begin{itemize}
+      \item Git / GitLab (Grundkenntnisse)
+      \item MS Office (Anwendungssicher)
+    \end{itemize}}
+\vspace{0.3cm}
+\cvskill
+  {Sprachen}
+  { \begin{itemize}
+      \item Deutsch (Muttersprache)
+      \item Englisch (fließend in Wort und Schrift)
+    \end{itemize}}
+\vspace{0.3cm}
+\cvskill
+  {Stipendien}
+  {Leistungsstipendium der Universität Innsbruck 
+  im Jahr 2023/2024 und 2024/2025} 
+
+\cvskill
+  {Interessen}
+  {Bergsteigen, Schach, Volleyball (Mitglied in Volleyball-Verein), Klettern}
+
+\end{cvskills}
+
+\vspace{0.5em}
+\begin{flushleft}
+\includegraphics[width=4cm]{Hechenblaikner_signature.jpg}\\[-0.3em]
+{\bodyfontlight Luca Hechenblaikner, Gries am Brenner am 06. November 2025\\[0.1em]}
+\end{flushleft}
